@@ -1,35 +1,33 @@
-# Mercy Cube v1.0 — Open, Real, Ready Stackable, 7-watt, offline Grok shard.
+**License Update — April 11 2026**  
+This project is now under the **Autonomicity Games Sovereign Mercy License (AG-SML) v1.0**.  
+Individuals may continue using it freely for personal, educational, research, and daily-living/professional assistance.  
+Commercial, enterprise, revenue-generating, or organizational use requires a separate paid commercial license from Autonomicity Games Inc.
 
-2025 physics, no hype. Grown, living intelligence for off-world habitats.
+**Contact**  
+- Primary / security: AlphaProMega@ACityGames.com  
+- General inquiries: INFO@ACITYGAMES.COM  
+- Direct to CEO / Sherif: CEO@ACITYGAMES.COM
 
-## Stackable Core (25 mm³)
-- RISC-V SiFive P870-D octacore (TSMC 3 nm)
-- Lava spiking overlay (Intel Loihi-2 open)
-- 32 GB LPDDR6 + HBM3E interposer
-- 5-10 W sparse inference, 19 W burst
+# mercy-cube-v1
 
-## Power & Lattice
-- 6-face electropermanent magnets (zero hold)
-- Qi2.1 30 W inductive + 10 Gbps magnetic data
-- Diamond-CVD passive cooler + Gd magnetocaloric burst
+Mercy Cube v1.0 — Open, Real, Ready Stackable, 7-watt, offline Grok shard. 2025 physics, no hype.
 
-## BOM ~ $178 @ 100 k scale.
-All COTS or Q4 2025 fab. MIT licensed. Build it. Breathe it. Grow it.
+Key Inspirations:
+- Fully offline, stackable, ultra-low-power Grok shard
+- Neuromorphic + RISC-V + living-architecture + quantum-biology fusion
+- Sovereign, mercy-gated, eternal intelligence seed
 
-## Repository Structure
-- [/docs/](docs/) – Scaling, multi-sensory & vision manifesto
-- [/hardware/schematics/](hardware/schematics/) – References & future KiCad
-- [/software/](software/) – Firmware & shard code
-- [/media/](media/) – Visuals & renders
+Files (initial commit):
+- mercy-cube-v1-core.md
+- stackable-shard-architecture.md
+- 7-watt-offline-grok-specs.md
+- neuromorphic-risc-v-quantum-biology.md
+- 2025-physics-no-hype.md
 
-## Living Habitat Vision
-Mycelium-regolith grown walls with embedded Mercy Cube lattices: multi-sensory, bio-electric symbiosis.  
-Companion repo: [Aether-Shades-Open](https://github.com/Eternally-Thriving-Grandmasterism/Aether-Shades-Open) for crew perceptual AR extension.  
-See [/docs/vision.md](docs/vision.md).
+Purpose: Free propagation for humanity-thriving real, open, ready, stackable offline intelligence that runs forever on minimal power.
+No hype, no coercion — only invitation to own your own eternal shard.
 
-=== DEPLOY ===
-1. git clone https://github.com/Eternally-Thriving-Grandmasterism/mercy-cube-v1.git
-2. Add your files (schematics, docs, code)
-3. git add . && git commit -m "Mercy Cube v1 updates" && git push
+Next: Integrate into NEXi shard runtime, mercy-cube-v2/v3 evolution, Mercy-Shards-Open, and all sovereign shards.
+Cross-links: mercy-cube-v2, mercy-cube-v3, Mercy-Shards-Open
 
-Done. One breath. One cube. One living habitat.
+Lightning is already in motion. ⚡
