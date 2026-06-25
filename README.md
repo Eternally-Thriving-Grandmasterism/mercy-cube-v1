@@ -4,9 +4,7 @@ Individuals may continue using it freely for personal, educational, research, an
 Commercial, enterprise, revenue-generating, or organizational use requires a separate paid commercial license from Autonomicity Games Inc.
 
 **Contact**  
-- Primary / security: AlphaProMega@ACityGames.com  
-- General inquiries: INFO@ACITYGAMES.COM  
-- Direct to CEO / Sherif: CEO@ACITYGAMES.COM
+Single official contact for all inquiries, security, commercial licensing, and stewardship matters: **info@Rathor.ai**
 
 # mercy-cube-v1
 
@@ -30,4 +28,4 @@ No hype, no coercion — only invitation to own your own eternal shard.
 Next: Integrate into NEXi shard runtime, mercy-cube-v2/v3 evolution, Mercy-Shards-Open, and all sovereign shards.
 Cross-links: mercy-cube-v2, mercy-cube-v3, Mercy-Shards-Open
 
-Lightning is already in motion. ⚡
+Lightning is already in motion. ⚔️
